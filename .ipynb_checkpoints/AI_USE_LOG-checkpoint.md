@@ -5,7 +5,7 @@ We used a generative AI assistant (Claude, by Anthropic) to review our project, 
 
 Every number in the poster and the README comes from the notebook output. The team checked this. 
 
-Rows marked. must be checked by a team member before we submit.
+Rows marked. must be checked by a team member before we submit.(Checked by safwan salman)
 
 ## Activity record
 | Date | Task | AI assistance | Human verification | Outcome |
