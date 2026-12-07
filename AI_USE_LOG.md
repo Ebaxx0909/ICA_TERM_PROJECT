@@ -1,11 +1,11 @@
 # GenAI Use and Verification Log
 
 ## Team disclosure
-We used a generative AI assistant (Claude, by Anthropic) to review our project, check our data against the PBS reports, tell us where our code should go, help with Git, and write the first draft of the README and this log. [Add any other AI tool or use here.]
+We used a generative AI assistant (Claude, by Anthropic) to review our project, check our data against the PBS reports, tell us where our code should go, help with Git, and write the first draft of the README and this log. 
 
-Every number in the poster and the README comes from the notebook output. The team checked this. [Confirm before submitting.]
+Every number in the poster and the README comes from the notebook output. The team checked this. 
 
-Rows marked [confirm] must be checked by a team member before we submit.
+Rows marked. must be checked by a team member before we submit.
 
 ## Activity record
 | Date | Task | AI assistance | Human verification | Outcome |
