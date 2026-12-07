@@ -3,22 +3,23 @@
 
 Group 1 (Vibe-Coders): Ebaad Ahmed, Shees Zakarya, Zain ul Abideen, Safwan Salman
 Course: Introduction to Computer Applications
+Section: 101448
 
 ## What are we studying?
-Our main question: between January 2024 and October 2026, did low-income households (SPI Q1) face higher inflation than high-income households (SPI Q5), and which items and periods drive the gap?
+Research question: Between January 2024 and October 2026, did low-income households (SPI Q1) face higher inflation than high-income households (SPI Q5), and which items and periods drive the gap? 
 
 Q1 is the lowest-income 20% of households. Q5 is the highest-income 20%.
 
 ## What did we find?
 - Fuel jumped in 2026. Petrol averaged Rs 266 per litre in 2024 and Rs 262 in 2025, then Rs 336 in 2026 (+28%). Diesel went from Rs 270 to Rs 270 to Rs 353 (+31%). The 2026 average has 9 months.
 - A few items rose very fast. Compared with the same month last year, tomatoes rose 208.5% (July 2026) and onions rose 131.9% (April 2024). Gas charges rose about 1,100%, so we left them out of the chart.
-- Not every price rose. From January 2024 to October 2026, ladies' sandals rose about 25.7% a year and LPG cylinders about 20.3%. Eggs fell about 15.6% a year and garlic about 10.9%.
+- However, we observed that not every price rose. From January 2024 to October 2026, ladies' sandals rose about 25.7% a year and LPG cylinders about 20.3%. Eggs fell about 15.6% a year and garlic about 10.9%.
 - The share of items costlier than a year earlier was 90.2% in January 2024, 56.9% in April 2025 and 70.6% in October 2026.
 - Cities are different. In 2026 Lahore had the highest median yearly price change (7.24%), then Peshawar (6.40%). Bahawalpur was lowest (2.32%) and the only city lower than in 2025.
 - All five income groups saw a similar price rise. From January 2024 to October 2026 the price index rose 13.4% for Q1 and 14.0% for Q5. Q4 was highest (14.5%) and Q2 was lowest (12.9%).
 - The same prices hurt poor households much more. Our essentials basket costs about Rs 13,106 in October 2026. That is 32.2% of the minimum wage (Rs 40,700) and 31.3% of the poorest 20%'s income. For the richest 20% it is only 9.4%.
 
-So prices rose by almost the same amount for everyone, but the burden was not the same.
+ As a result, prices rise by almost the same amount for everyone, but the burden was not the same.
 
 ## What data did we use?
 Data from the Pakistan Bureau of Statistics (PBS), January 2024 to October 2026.
@@ -61,4 +62,4 @@ How we cleaned `Data_set.csv` is in `03_data_quality_log.md`. We dropped the Gro
 - The notebook is descriptive only. We did not build a prediction model.
 
 ## How did we use GenAI?
-We used Claude to review our project, check our data, advise on our code and write these documents. The full list is in `AI_use_log.md`.
+We used Claude as a helping tool to review our project, check our data, advise on our code. The full list is in `AI_use_log.md`.

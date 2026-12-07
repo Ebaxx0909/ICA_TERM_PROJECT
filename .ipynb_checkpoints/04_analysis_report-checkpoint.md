@@ -10,28 +10,28 @@ households.
 2. **Part 1: Data cleaning**
 • Dropped the Group column (a batch label: A = 2024, B = 2025, C = 2026) and built a proper Date
 column from Year and Month.
-• Trimmed stray spaces in the Description and Unit columns.
-• Filled 31 missing city prices each for Gujranwala, Sialkot and Lahore, and the missing Khuzdar prices,
-with the item's national average price for that month. No null values remain.
-• Sorted the data by item and date, checked the row count, types and duplicates, and saved the result as
+• We also trimmed stray spaces in the description and unit columns.
+• After that filled 31 missing city prices each for Gujranwala, Sialkot and Lahore, and the missing Khuzdar prices,
+with the item's national average price for that month. Thus leaving no empty values remain.
+• In the end, we sorted out the data by item and date, checked the row count, types and duplicates, and saved the result as
 Data_set_clean.csv.
 
 3. **Fuel prices**
-• Petrol Super averaged Rs 265.98 per litre in 2024, Rs 262.03 in 2025 and Rs 335.52 in 2026 (+28.05%
+• Petrol Super averaged out to be Rs 265.98 per litre in 2024, Rs 262.03 in 2025 and Rs 335.52 in 2026 (+28.05%
 on 2025).
 • Hi-Speed Diesel followed the same pattern: Rs 270.37, Rs 270.39 and Rs 352.92 (+30.52% on 2025).
-• Prices were almost identical across Islamabad, Lahore, Karachi, Peshawar and Quetta. The notebook
-compares the years and the two fuels with bar, line and pie charts.
+• Prices were almost same across islamabad, Lahore, karachi, Peshawar and Quettta. In this notebook, we have provided
+a comparision of the years and the two fuels with bar, line and pie charts.
 
 4. **Peak price rises and city inflation**
 • Among the items shown, tomatoes had the largest year-on-year rise (208.5% in July 2026), followed by
-onions (131.9% in April 2024). Gas charges were excluded from the chart because of their extreme
+onions (131.9% in April 2024). Gas charges have been excluded from the chart because of their extreme
 values.
-• Median city inflation in 2026 was highest in Lahore (7.24%) and Peshawar (6.40%). These are
-equal-weighted item medians, not official rates.
-• The share of items costlier than a year earlier fell from 90.2% in January 2024 to a low of 56.9% in April
+• Median city inflation in 2026 was highest in Lahore (7.24%) and Peshawar (6.40%). Let this be known that these are
+equal-weighted item medians, not Official rates.
+• Observations turned out to be that the share of items costlier than a year earlier fell from 90.2% in January 2024 to a low of 56.9% in April
 2025, and was 70.6% in October 2026.
-• Over the whole period, ladies' sandals (about 25.7% a year) and LPG cylinders (20.3%) rose fastest,
+• Conclusion was that over the whole period, ladies' sandals (about 25.7% a year) and LPG cylinders (20.3%) rose fastest,
 while eggs (-15.6%) and garlic (-10.9%) fell most.
 
 5. **Essentials basket and affordability**
@@ -89,5 +89,4 @@ Support domestic manufacturing and exports to ease pressure on the currency and 
 **For households**
 
 Buy staples in bulk when prices are low, and use cheaper substitutes when items spike. In your data, eggs and garlic fell in price. Reduce fuel use through carpooling, public transport or efficient vehicles, and build an emergency savings buffer.
-
-==============================================================================================================================
+ 
