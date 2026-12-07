@@ -1,9 +1,17 @@
 # GenAI Use
 
 ## Team disclosure
+<<<<<<< HEAD
 We used a generative AI (Claude) to review our project, check our data against the PBS reports, tell us where our code should go, help with Git, helped compile raw data into CSV files, and write the first draft of the README and this log.
 
 Every number in the poster and the README comes from the notebook output. The team checked this.
+=======
+We used a generative AI assistant (Claude, by Anthropic) to review our project, check our data against the PBS reports, tell us where our code should go, help with Git, and write the first draft of the README and this log. 
+
+Every number in the poster and the README comes from the notebook output. The team checked this. 
+
+Rows marked. must be checked by a team member before we submit.(Checked by safwan salman)
+>>>>>>> 952bc29a18001fd72c21779470633e45ea5696bb
 
 ## Activity record
 | Date | Task | AI assistance | Human verification | Outcome |
