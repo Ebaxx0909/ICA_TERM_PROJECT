@@ -1,23 +1,14 @@
 # GenAI Use
 
 ## Team disclosure
-<<<<<<< HEAD
-We used a generative AI (Claude) to review our project, check our data against the PBS reports, tell us where our code should go, help with Git, helped compile raw data into CSV files, and write the first draft of the README and this log.
-
+We used a generative AI (Claude) to review our project, check our data against the PBS reports, tell us where our code should go, help with Git, helped compile raw data into CSV files.
 Every number in the poster and the README comes from the notebook output. The team checked this.
-=======
-We used a generative AI assistant (Claude, by Anthropic) to review our project, check our data against the PBS reports, tell us where our code should go, help with Git, and write the first draft of the README and this log. 
-
-Every number in the poster and the README comes from the notebook output. The team checked this. 
-
-Rows marked. must be checked by a team member before we submit.(Checked by safwan salman)
->>>>>>> 952bc29a18001fd72c21779470633e45ea5696bb
 
 ## Activity record
 | Date | Task | AI assistance | Human verification | Outcome |
 |---|---|---|---|---|
-| 2026-11-26 to 2026-11-27  | Compiled the raw data acquired from PBS into CSV files |
-| 2026-11-28 to 2026-12-03 | Review the project | Claude acted as a senior data analyst. It rated the project and listed what was weak. | We compared its points with the student project guide.|
+| 2026-11-26 to 2026-11-27  | Compiled the raw data acquired from PBS into CSV files |The raw data we gave claude, we asked it to convert into CSV file.| We then compared it with the data on the PBS website| This was done to ensure that Ai didn't create any imaginary numbers | 
+| 2026-11-28 to 2026-12-03 | Review the project | Claude acted as a senior data analyst. It rated the project and listed what was weak. | We compared its points with the student project guide.| 
 | 2026-12-04 to 2026-12-06 | Check our quintile file against PBS | We gave Claude the PBS weekly SPI reports. It compared them with `category_inflation_index_by_quintile.csv` and found they do not match. | We uploaded the reports ourselves. | It's Added to the limits in the README file. |
 | 2026-12-07 | Go back to the earlier notebook on GitHub | Claude gave us Git commands to restore the notebook from commit `42fee33`. | We ran each command ourselves and checked the push on GitHub. | Notebook restored (commit `73d7efa`). 
 

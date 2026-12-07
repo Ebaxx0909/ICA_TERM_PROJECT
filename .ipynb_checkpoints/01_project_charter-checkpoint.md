@@ -3,14 +3,9 @@
 ## Team and project
 - **Team Number**:1
 - **Team Name**:Vibe-Coders
-=======
-- **Team Number:** 1
-- **Team Name:** Vibe-Coders
-- **Team ERP ID's:** 36126, 36122, 32127, 36147
->>>>>>> 952bc29a18001fd72c21779470633e45ea5696bb
 - **Project title:** Pakistan's Inflation Trap: Which Households feel it most?
 - **Team members:** Ebaad Ahmed, Shees Zakarya, Zain ul Abideen, Safwan Salman
-- **ERP IDS:0** 36126, 36122, 36127, 36147
+- **ERP IDS:** 36126, 36122, 36127, 36147
 - **Course:** Introduction to Computer Applications 
 
 ## Problem and research question
