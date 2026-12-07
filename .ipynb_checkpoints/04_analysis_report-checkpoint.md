@@ -89,3 +89,5 @@ Support domestic manufacturing and exports to ease pressure on the currency and 
 **For households**
 
 Buy staples in bulk when prices are low, and use cheaper substitutes when items spike. In your data, eggs and garlic fell in price. Reduce fuel use through carpooling, public transport or efficient vehicles, and build an emergency savings buffer.
+
+==============================================================================================================================
