@@ -1,8 +1,9 @@
 # Project Charter
 
 ## Team and project
-- **Team Number:**1
-- **Team Name:**Vibe-Coders
+- **Team Number:** 1
+- **Team Name:** Vibe-Coders
+- **Team ERP ID's:** 36126, 36122, 32127, 36147
 - **Project title:** Pakistan's Inflation Trap: Which Households feel it most?
 - **Team members:** Ebaad Ahmed, Shees Zakarya, Zain ul Abideen, Safwan Salman
 - **Course:** Introduction to Computer Applications 
@@ -16,7 +17,7 @@ between January 2024 and October 2026, did low-income households (SPI Q1) face h
 | Coordinator | Organizes meetings, tracks tasks, checks submission | Safwan |
 | Data Lead | Loads data and records cleaning decisions | Ebaad |
 | Analysis Lead | Produces summaries and charts | Shees |
-| Poster creator | Prepares the presentation poster | Shees |
+| Poster creator | Prepares the presentation poster | zain |
 
 All members review the final claims and code.
 
